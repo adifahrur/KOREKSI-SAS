@@ -2374,7 +2374,7 @@ function buatResponJSON(objek) {
                 throw new Error('Link perantara AI belum dipasang di kode HTML. Tempelkan URL /exec Apps Script pada variabel AI_PROXY_URL sebelum mengunggah ke GitHub.');
             }
 
-            const modelsToTry = ['gemini-2.5-flash', 'gemini-2.0-flash'];
+            const modelsToTry = ['gemini-3.8-flash', 'gemini-2.5-flash'];
 
             const parts = [{ text: prompt }];
             for (const p of photosArray) {
